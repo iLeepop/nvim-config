@@ -1,0 +1,6 @@
+# packer.nvim 自动生成，不纳入版本管理
+plugin/
+
+# 本地/机器相关文件
+*.log
+.DS_Store
